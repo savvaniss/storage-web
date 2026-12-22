@@ -1,5 +1,7 @@
 # StorageWeb
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 
 this client side app part of Storage Project is running on heroku https://storage-web.herokuapp.com based on master branch. All working REST requests are accesible for testing
 
@@ -29,3 +31,11 @@ Before running the tests make sure you are serving the app via `ng serve`.
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+
+## License
+
+Copyright (c) 2017-2026 Savvanis Spyros. Licensed under [MITNC-1.0](LICENSE) ("MIT + NO CLAUDE", SPDX `LicenseRef-MITNC-1.0`): the MIT terms for everyone except Anthropic, PBC and its affiliates, which are granted no rights. See [`LICENSE`](LICENSE) for the full text.
+
+Versions published before 22 December 2026 were released under MIT (stated in package.json; no license file was published) and keep that license.
+
+The project was started from the Angular CLI scaffold. Its npm dependencies are not in this repository and keep their own licenses.
